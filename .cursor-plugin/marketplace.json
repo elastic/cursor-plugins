@@ -10,7 +10,7 @@
     {
       "name": "elastic",
       "source": "elastic",
-      "description": "Elastic skills and documentation — Elasticsearch, Kibana, Observability, Security, Cloud, ES|QL, OpenTelemetry, and MCP docs access"
+      "description": "Elastic skills and MCP servers — Elasticsearch, Kibana, Observability, Security, Cloud, ES|QL, OpenTelemetry, documentation, and Serverless access"
     }
   ]
 }

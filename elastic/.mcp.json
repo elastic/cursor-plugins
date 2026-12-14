@@ -2,6 +2,12 @@
   "mcpServers": {
     "elastic-docs": {
       "url": "https://www.elastic.co/docs/_mcp/"
+    },
+    "elastic": {
+      "url": "https://mcp.elastic.co/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json"
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "elastic",
   "displayName": "Elastic",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Elastic skills and MCP servers — Elasticsearch, Kibana, Observability, Security, Cloud, ES|QL, OpenTelemetry, documentation, and Serverless access",
   "license": "Apache-2.0",
   "author": {
